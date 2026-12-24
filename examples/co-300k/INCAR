@@ -1,0 +1,43 @@
+SYSTEM = SiO2-Co MLFF-AIMD 300 K
+
+# Electronic structure: MD settings; spin treatment differs from relaxation
+PREC = Accurate
+ENCUT = 450
+EDIFF = 1.0E-5
+ALGO = Normal
+NELM = 120
+NELMIN = 4
+
+ISMEAR = 0
+SIGMA = 0.05
+ISPIN = 1
+LASPH = .TRUE.
+ISYM = 0
+LREAL = Auto
+ADDGRID = .TRUE.
+
+# NVT molecular dynamics
+IBRION = 0
+ISIF = 2
+SMASS = 2
+POTIM = 0.5
+NSW = 20000
+TEBEG = 300
+TEEND = 300
+RANDOM_SEED = 30003 0 0
+
+# Fresh on-the-fly MLFF training; no foreign ML_AB/ML_FF is permitted
+ML_LMLFF = .TRUE.
+ML_MODE = train
+ML_ISTART = 0
+ML_MCONF = 1500
+ML_MB = 1500
+ML_RCUT1 = 8.0
+ML_RCUT2 = 5.0
+
+# Compact output and parallelization
+NWRITE = 0
+LWAVE = .FALSE.
+LCHARG = .FALSE.
+LORBIT = 11
+NCORE = 8

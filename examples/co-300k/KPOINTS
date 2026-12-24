@@ -1,0 +1,5 @@
+BZ-sampling      # comment
+0                # 0, automatic generation
+G                # sampling method: M, Monkhorst-Pack; G, Gamma
+1  1  1
+0  0  0

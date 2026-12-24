@@ -1,0 +1,33 @@
+SYSTEM = SiO2-Co ionic relaxation
+
+# Electronic structure: PBE PAW, consistent with subsequent MLFF-AIMD
+PREC = Accurate
+ENCUT = 450
+EDIFF = 1.0E-6
+ALGO = Normal
+
+NELM = 120
+NELMIN = 4
+
+ISMEAR = 0
+SIGMA = 0.05
+ISPIN = 2
+MAGMOM = 36*0.0 18*0.0 18*3.0
+LASPH = .TRUE.
+LMAXMIX = 4
+ISYM = 0
+LREAL = Auto
+ADDGRID = .TRUE.
+
+# Fixed-cell ionic optimization
+ML_LMLFF = .FALSE.
+IBRION = 2
+ISIF = 2
+NSW = 250
+EDIFFG = -0.02
+
+# Output and parallelization
+LWAVE = .FALSE.
+LCHARG = .FALSE.
+LORBIT = 11
+NCORE = 8

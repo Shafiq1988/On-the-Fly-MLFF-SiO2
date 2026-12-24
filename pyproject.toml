@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sio2-mlff-tools"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+license = {file = "LICENSE"}
+
+[tool.setuptools]
+py-modules = ["mlff"]
+
+[project.scripts]
+sio2-mlff = "mlff:main"

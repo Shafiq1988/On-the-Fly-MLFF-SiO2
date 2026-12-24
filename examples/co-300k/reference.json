@@ -1,0 +1,12 @@
+{
+  "metal": "Co",
+  "frames_total": 20000,
+  "discarded": 2000,
+  "blocks": 20,
+  "cutoff_MM_A": 2.88305,
+  "cutoff_MO_A": 2.51,
+  "CN_MM": 2.5741975309,
+  "CN_MO": 2.4153549383,
+  "SEM_MM": 0.0142224123,
+  "SEM_MO": 0.0201584164
+}
